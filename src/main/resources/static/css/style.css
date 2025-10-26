@@ -1,0 +1,527 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.img-loaded{
+    background: url('/images/home-page.jpg') no-repeat center center/cover;
+}
+
+/* Header & Navigation */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    margin: 0;
+}
+header nav {
+    display: flex;
+    align-items: center;
+}
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    /* FIX #2: Add space between nav links and the welcome message */
+    margin-right: 30px;
+}
+header nav ul li {
+    margin-left: 20px;
+}
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Login/Logout Button Styling */
+.btn-login {
+    background: #f7c08a;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block; /* Ensures padding and other properties work well */
+    border: none; /* Removes default button border */
+    cursor: pointer; /* Makes it look clickable */
+    text-align: center; /* Centers text inside the button */
+}
+/* FIX #1: Added a hover effect for better user feedback */
+.btn-login:hover {
+    background: #e7b07a;
+}
+
+/* Hero Section */
+.hero {
+    background: url('/images/home-page.jpg') no-repeat center center/cover;
+    height: 60vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* General Section */
+.section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+/* Menu & Category Grids */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+.category-link {
+    display: block;
+    padding: 40px 20px;
+    background: #fff;
+    text-decoration: none;
+    color: #333;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.item-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.item-card {
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    text-align: left;
+    transition-duration: 0.8s;
+}
+
+.item-card:hover{
+    background: #eae9e9;
+    scale: 1.01;
+    transition-duration: 0.8s;
+}
+
+.item-card img {
+    width: 100%;
+    height: 50%;
+    align-self: center;
+    object-fit: cover;
+}
+.item-content {
+    padding: 15px;
+}
+
+/* --- Footer Styles --- */
+.site-footer {
+    background-color: #333;
+    color: #a9a9a9; /* Light gray for text */
+    padding: 40px 0;
+    font-size: 0.9em;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-column h4 {
+    color: #fff;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+.footer-column p, .footer-column li {
+    line-height: 1.8;
+}
+
+.footer-logo {
+    max-width: 100px; /* Adjust size as needed */
+    margin-bottom: 10px;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+/* --- Item Detail Page Styles --- */
+.item-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.item-image-container img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.item-info-container h2 {
+    margin-top: 0;
+}
+
+.reviews-section {
+    margin-top: 40px;
+    text-align: left;
+    border-top: 1px solid #ddd;
+    padding-top: 30px;
+}
+
+.review-list {
+    margin-top: 20px;
+}
+
+.review-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 15px;
+}
+.review-card p {
+    margin: 5px 0;
+}
+
+.item-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.form-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+.form-container input, .form-container select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.user-table th, .user-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+.user-table th {
+    background-color: #f2f2f2;
+}
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-delete:hover {
+    background-color: #c82333;
+}
+
+
+.form-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Creates a two-column layout */
+    gap: 15px; /* Adds space between grid items */
+}
+
+.form-grid .grid-full-width {
+    grid-column: 1 / -1; /* Makes an item span the full width of the grid */
+}
+
+.form-grid input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-grid label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* --- Alert Message Styles --- */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+}
+
+.alert-danger {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+/* --- Cart Icon Styles --- */
+.cart-container {
+    position: relative; /* This is the positioning anchor for the badge */
+    margin-right: 20px;
+}
+
+.cart-icon {
+    width: 28px;  /* Adjust size as needed */
+    height: 28px;
+    vertical-align: middle; /* Aligns the icon nicely with the text */
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;   /* Positions the bubble on the top edge */
+    right: -8px; /* Positions the bubble on the right edge */
+    background-color: #dc3545; /* Red color for notifications */
+    color: white;
+    border-radius: 50%; /* Makes it a circle */
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- Notification Page Styles --- */
+.notification-list .notification-item {
+    display: block;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #333;
+    border-left: 5px solid #f7c08a;
+    transition: background-color 0.3s;
+}
+
+.notification-list .notification-item:hover {
+    background-color: #f8f9fa;
+}
+
+.notification-item p {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.notification-item small {
+    color: #6c757d;
+}
+
+/* --- Order History Page Styles --- */
+.order-history-list {
+    text-align: left;
+}
+.order-card {
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+.order-card-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+}
+.order-card-header p {
+    margin: 5px 0 0 0;
+    font-size: 0.9em;
+    color: #6c757d;
+}
+.order-card-body {
+    padding: 15px;
+}
+.order-card-body h4 {
+    margin-top: 0;
+}
+.order-card-body ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.drop-zone {
+    max-width: 100%;
+    height: 150px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    color: #777;
+    background-color: #fafafa;
+    border: 2px dashed #009578;
+    border-radius: 10px;
+    position: relative;
+    transition: background-color 0.2s;
+}
+
+.drop-zone:hover {
+    background-color: #f6f6f6;
+}
+
+.drop-zone--over {
+    border-style: solid;
+    background-color: #e8e8e8;
+}
+
+.drop-zone__input {
+    display: none;
+}
+
+.drop-zone__thumb {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #f4f4f4;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.drop-zone__prompt {
+    color: #555;
+}
+/* ... (at the end of your existing file) ... */
+
+/* --- Modal Styles for Pop-up Forms --- */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1001; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 5px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* --- Inventory Table Styles --- */
+.low-stock-row {
+    background-color: #f8d7da !important;
+    color: #721c24;
+}
+
+.status-pending {
+    color: #856404;
+    font-weight: bold;
+}
+
+.status-approved {
+    color: #155724;
+    font-weight: bold;
+}
+
+.star-rating {
+    display: flex;
+    align-items: center;
+    font-size: 1.2em;
+    color: #fdcc0d;
+}
+.star-rating-form {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+.star-rating-form input { display: none; }
+.star-rating-form label {
+    font-size: 2em;
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.star-rating-form input:checked ~ label,
+.star-rating-form label:hover,
+.star-rating-form label:hover ~ label {
+    color: #fdcc0d;
+}
